@@ -1,0 +1,359 @@
+:root {
+  --color-1: #ffdab9;
+  --color-2: #f07103;
+  --color-3: #000;
+  --color-4: #4e0202;
+  --border: 6px double;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.ground {
+  width: 100%;
+  height: 50%;
+  background-color: #46dd46;
+  position: absolute;
+  top: 16rem;
+  left: 0;
+  z-index: 1;
+}
+.sky {
+  z-index: 0;
+  background: radial-gradient(
+    closest-corner circle at 90% 10%,
+    #ddcf04,
+    #ddcf04 20%,
+    #e1f80f 21%,
+    #f5f79c 100%
+  );
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+/* house */
+#house {
+  width: 45%;
+  height: 70%;
+  border: 5px solid;
+  position: absolute;
+  top: 15%;
+  z-index: 2;
+  background-color: var(--color-1);
+  margin-left: 5rem;
+}
+.chimeny {
+  width: 15%;
+  height: 20%;
+  position: absolute;
+  top: -20%;
+  left: 5%;
+  background: repeating-linear-gradient(
+    var(--color-3),
+    var(--color-3) 25%,
+    var(--color-1) 25%,
+    var(--color-1) 30%
+  );
+}
+.roof {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 25%;
+  background: repeating-linear-gradient(
+    55deg,
+    var(--color-3),
+    var(--color-3) 5%,
+    var(--color-1) 5%,
+    var(--color-1) 10%
+  );
+  border-bottom: 5px solid;
+}
+.window {
+  width: 20%;
+  height: 30%;
+  border: var(--border);
+  position: absolute;
+  top: 40%;
+  background-color: var(--color-2);
+}
+.left {
+  left: 10%;
+}
+.right {
+  right: 10%;
+}
+.window-line {
+  width: 50%;
+  height: 100%;
+  border-right: var(--border);
+}
+.door {
+  width: 22%;
+  height: 55%;
+  position: absolute;
+  bottom: 0;
+  left: 39%;
+  border: var(--border);
+  background-color: var(--color-2);
+}
+.door-locker {
+  width: 20%;
+  height: 20%;
+  border-radius: 50%;
+  position: absolute;
+  top: 45%;
+  right: 0;
+  border: var(--border);
+}
+.rug {
+  width: 20%;
+  height: 15%;
+  border: var(--border);
+  background-color: var(--color-3);
+  color: var(--color-1);
+  transform: skew(-30deg);
+  position: absolute;
+  bottom: -18%;
+  left: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+/* cat */
+.cat {
+  width: 8%;
+  height: 15%;
+  background-color: var(--color-3);
+  z-index: 3;
+  position: absolute;
+  top: 50%;
+  right: 30%;
+  border-radius: 46%;
+}
+.ears {
+  border-bottom: 2.5rem solid var(--color-3);
+  border-left: 1.5rem solid transparent;
+  border-right: 1.5rem solid transparent;
+  position: absolute;
+  border-top-left-radius: 90%;
+  border-top-right-radius: 10%;
+  top: -11%;
+  z-index: 0;
+}
+.left-ear {
+  left: -22%;
+  transform: rotate(-50deg);
+}
+.right-ear {
+  right: -22%;
+  transform: rotate(50deg);
+}
+.ears-inners {
+  border-bottom: 1.6rem solid var(--color-1);
+  border-left: 0.8rem solid transparent;
+  border-right: 0.8rem solid transparent;
+  position: absolute;
+  border-radius: 90% 10% 40% 40%;
+  top: -3%;
+}
+.left-ear-inner {
+  left: -10%;
+  transform: rotate(-50deg);
+}
+.right-ear-inner {
+  right: -10%;
+  transform: rotate(50deg);
+}
+.eyes {
+  position: absolute;
+  top: 30%;
+  width: 20%;
+  height: 18%;
+  border-radius: 50%;
+  background-color: var(--color-1);
+}
+.left-eye {
+  left: 20%;
+  transform: rotate(-25deg);
+}
+.right-eye {
+  right: 20%;
+  transform: rotate(25deg);
+}
+.eyes-inners {
+  position: absolute;
+  top: 32%;
+  width: 9%;
+  height: 12%;
+  border-radius: 50%;
+  background-color: var(--color-3);
+}
+.left-eye-inner {
+  left: 25%;
+  transform: rotate(30deg);
+}
+.right-eye-inner {
+  right: 25%;
+  transform: rotate(-30deg);
+}
+.nose {
+  border-top: 1.5rem solid var(--color-1);
+  border-left: 0.8rem solid transparent;
+  border-right: 0.8rem solid transparent;
+  position: absolute;
+  border-radius: 50% 50% 50%;
+  top: 50%;
+  left: 39%;
+}
+.mouth {
+  border: 2px solid var(--color-1);
+  border-radius: 190%/190% 150% 0 0;
+  width: 25%;
+  height: 40%;
+  position: absolute;
+  top: 40%;
+  border-color: var(--color-1) transparent transparent transparent;
+}
+.left-mouth {
+  left: 28%;
+  transform: rotate(170deg);
+}
+.right-mouth {
+  right: 30%;
+  transform: rotate(175deg);
+}
+.mouth-lines {
+  border-bottom: 2px solid var(--color-1);
+  position: absolute;
+  width: 25%;
+}
+.left-top {
+  left: 18%;
+  top: 65%;
+  transform: rotate(12deg);
+}
+.left-middle {
+  left: 18%;
+  top: 68%;
+}
+.left-bottom {
+  left: 18%;
+  top: 72%;
+  transform: rotate(-10deg);
+}
+.right-top {
+  right: 18%;
+  top: 65%;
+  transform: rotate(-10deg);
+}
+.right-middle {
+  right: 18%;
+  top: 69%;
+}
+.right-bottom {
+  right: 18%;
+  top: 72%;
+  transform: rotate(12deg);
+}
+.body {
+  width: 150%;
+  height: 90%;
+  background-color: var(--color-3);
+  position: absolute;
+  bottom: -45%;
+  left: 46%;
+  border-radius: 45%;
+  z-index: -1;
+}
+.legs {
+  width: 10%;
+  height: 80%;
+  border: 1px solid var(--color-4);
+  background-color: var(--color-3);
+  position: absolute;
+  border-color: transparent #333333 transparent #333333;
+  border-top-left-radius: 30%;
+  border-top-right-radius: 30%;
+}
+.left-leg-forward {
+  top: 70%;
+  left: 25%;
+  height: 60%;
+}
+.right-leg-forward {
+  top: 70%;
+  right: 20%;
+  height: 60%;
+}
+.left-leg-back {
+  top: 55%;
+  left: 18%;
+}
+.right-leg-back {
+  top: 55%;
+  right: 25%;
+}
+/*.legs-bottom {
+  width: 10%;
+  height: 10%;
+  background-color: var(--color-3);
+  border: 5px solid var(--color-1);
+  border-color: var(--color-1) transparent transparent transparent;
+  position: absolute;
+  border-radius: 190%/190% 150% 0 0;
+  z-index: -1;
+}
+.forward-left-one {
+  bottom: -60%;
+  left: 15%;
+  transform: rotate(200deg);
+}
+.forward-right-one {
+  bottom: -45%;
+  right: 35%;
+  transform: rotate(-150deg);
+}
+.back-left-one {
+  bottom: -25%;
+  left: 18%;
+  transform: rotate(220deg);
+}
+.back-right-one {
+  bottom: -25%;
+  right: 25%;
+  transform: rotate(-150deg);
+}*/
+.tail {
+  border-right: 20px solid black;
+  border-radius: 40%;
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  bottom: -55%;
+  right: -15%;
+  z-index: -1;
+}
+@media (max-width: 600px) {
+  .cat {
+    left: 30%;
+    top: 70%;
+    width: 20%;
+  }
+  .rug {
+    width: 40%;
+    left: 30%;
+    font-weight: normal;
+    font-size: 0.8em;
+    background-color: var(--color-2);
+  }
+  .nose {
+    left: 33%;
+  }
+  #house {
+    width: 60%;
+  }
+}
